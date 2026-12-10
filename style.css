@@ -6,9 +6,11 @@
 }
 
 div.gallery {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: flex-start;
+   display: flex;
+   flex-wrap: wrap;
+   justify-content: center;
+   flex-direction: row;
+   align-items: center;
 }
 
 div.gallery-item {
@@ -26,7 +28,7 @@ div.gallery-item img {
   height: auto;
 }
 
-div.gallery-item-divdesc {
+div.gallery-item div.desc {
   padding: 15px;
   text-align: center;
 }
