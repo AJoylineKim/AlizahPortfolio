@@ -10,6 +10,7 @@ div.gallery {
    justify-content: center;
    flex-direction: row;
    align-items: center;
+   flex-wrap: nowrap;
 }
 
 div.gallery-item {
